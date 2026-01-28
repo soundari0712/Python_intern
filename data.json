@@ -1,0 +1,20 @@
+[
+    {
+        "Name": "Abi",
+        "Math": 80,
+        "Science": 90,
+        "English": 85
+    },
+    {
+        "Name": "Sangavi",
+        "Math": 70,
+        "Science": 75,
+        "English": 80
+    },
+    {
+        "Name": "Soundari",
+        "Math": 85,
+        "Science": 88,
+        "English": 92
+    }
+]

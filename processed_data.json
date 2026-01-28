@@ -1,0 +1,26 @@
+[
+    {
+        "Name": "Abi",
+        "Math": 80,
+        "Science": 90,
+        "English": 85,
+        "Total": 255,
+        "Average": 85.0
+    },
+    {
+        "Name": "Sangavi",
+        "Math": 70,
+        "Science": 75,
+        "English": 80,
+        "Total": 225,
+        "Average": 75.0
+    },
+    {
+        "Name": "Soundari",
+        "Math": 85,
+        "Science": 88,
+        "English": 92,
+        "Total": 265,
+        "Average": 88.33333333333333
+    }
+]
